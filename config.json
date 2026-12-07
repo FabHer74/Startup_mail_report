@@ -1,0 +1,7 @@
+{
+  "search_period_days": 6,
+  "email": {
+    "sender_address": "fa.hernandez@laposte.net",
+    "recipient_address": "fa.hernandez@laposte.net"
+  }
+}
